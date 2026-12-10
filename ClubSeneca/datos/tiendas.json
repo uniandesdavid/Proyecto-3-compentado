@@ -1,0 +1,200 @@
+{
+  "tienda": {
+    "codigosDescuento": [
+      "ENT-0042",
+      "ENT-0043",
+      "ENT-0044",
+      "FIS-0007",
+      "FIS-0008"
+    ],
+    "ventas": [
+      {
+        "fecha": "2026-11-01",
+        "tipo": "VentaTienda",
+        "cantidades": [1],
+        "iva": 14535,
+        "articulos": ["Balón Básquet"],
+        "comprador": "mario",
+        "puntosRedimidos": 0,
+        "descuentoPorCodigo": 13500,
+        "idVenta": "VT-1"
+      },
+      {
+        "fecha": "2026-11-01",
+        "tipo": "VentaTienda",
+        "cantidades": [1],
+        "iva": 34960,
+        "articulos": ["Raqueta Tenis"],
+        "comprador": "ana",
+        "puntosRedimidos": 0,
+        "descuentoPorCodigo": 16000,
+        "idVenta": "VT-2"
+      },
+      {
+        "fecha": "2026-12-07",
+        "tipo": "VentaTienda",
+        "idBono": "T-7-B1",
+        "cantidades": [1],
+        "iva": 30400,
+        "articulos": ["Raqueta Tenis"],
+        "comprador": "sofia",
+        "puntosRedimidos": 0,
+        "descuentoPorCodigo": 40000,
+        "idVenta": "VT-3"
+      },
+      {
+        "fecha": "2026-12-07",
+        "tipo": "VentaTienda",
+        "idBono": "T-10-B1",
+        "cantidades": [1],
+        "iva": 12920,
+        "articulos": ["Balón Fútbol"],
+        "comprador": "b1",
+        "puntosRedimidos": 0,
+        "descuentoPorCodigo": 12000,
+        "idVenta": "VT-4"
+      }
+    ],
+    "sugerencias": [{
+      "tipo": "ArticuloTienda",
+      "precio": 18000,
+      "sugeridoPor": null,
+      "categoria": "Protección",
+      "nombre": "Muñequera",
+      "ubicaciones": {}
+    }],
+    "inventario": [
+      {
+        "tipo": "ArticuloTienda",
+        "precio": 80000,
+        "sugeridoPor": null,
+        "categoria": "Balones",
+        "nombre": "Balón Fútbol",
+        "ubicaciones": {
+          "Bodega": 9,
+          "Vitrina": 2
+        }
+      },
+      {
+        "tipo": "ArticuloTienda",
+        "precio": 200000,
+        "sugeridoPor": null,
+        "categoria": "Raquetas",
+        "nombre": "Raqueta Tenis",
+        "ubicaciones": {"Bodega": 3}
+      },
+      {
+        "tipo": "ArticuloTienda",
+        "precio": 20000,
+        "sugeridoPor": null,
+        "categoria": "Pelotas",
+        "nombre": "Pelotas Tenis",
+        "ubicaciones": {"Bodega": 6}
+      },
+      {
+        "tipo": "ArticuloTienda",
+        "precio": 150000,
+        "sugeridoPor": null,
+        "categoria": "Raquetas",
+        "nombre": "Raqueta Pádel",
+        "ubicaciones": {}
+      },
+      {
+        "tipo": "ArticuloTienda",
+        "precio": 90000,
+        "sugeridoPor": null,
+        "categoria": "Balones",
+        "nombre": "Balón Básquet",
+        "ubicaciones": {"Bodega": 3}
+      },
+      {
+        "tipo": "ArticuloTienda",
+        "precio": 40000,
+        "sugeridoPor": null,
+        "categoria": "Protección",
+        "nombre": "Tobillera",
+        "ubicaciones": {"Bodega": 10}
+      },
+      {
+        "tipo": "ArticuloTienda",
+        "precio": 100,
+        "sugeridoPor": null,
+        "categoria": "Comida",
+        "nombre": "BalonPrueba",
+        "ubicaciones": {"Bodega": 5}
+      }
+    ]
+  },
+  "cafeteria": {
+    "ventas": [
+      {
+        "fecha": "2026-11-01",
+        "tipo": "VentaCafeteria",
+        "cantidades": [
+          1,
+          1
+        ],
+        "iva": 880,
+        "articulos": [
+          "Barra de granola",
+          "Café"
+        ],
+        "descuento": 0,
+        "comprador": "ana",
+        "propina": 500,
+        "puntosRedimidos": 0,
+        "idVenta": "VC-1"
+      },
+      {
+        "fecha": "2026-12-07",
+        "tipo": "VentaCafeteria",
+        "idBono": "T-10-B2",
+        "cantidades": [3],
+        "iva": 1224,
+        "articulos": ["Barra de granola"],
+        "descuento": 2700,
+        "comprador": "b2",
+        "propina": 0,
+        "puntosRedimidos": 0,
+        "idVenta": "VC-2"
+      }
+    ],
+    "sugerencias": [{
+      "tipo": "Bebida",
+      "precio": 4500,
+      "sugeridoPor": null,
+      "esCaliente": false,
+      "nombre": "Té frío",
+      "ubicaciones": {}
+    }],
+    "inventario": [
+      {
+        "tipo": "Bebida",
+        "precio": 5000,
+        "sugeridoPor": null,
+        "esCaliente": true,
+        "nombre": "Café",
+        "ubicaciones": {"Bodega": 29}
+      },
+      {
+        "tipo": "Bebida",
+        "precio": 4000,
+        "sugeridoPor": null,
+        "esCaliente": false,
+        "nombre": "Limonada",
+        "ubicaciones": {"Bodega": 30}
+      },
+      {
+        "tipo": "Snack",
+        "precio": 6000,
+        "sugeridoPor": null,
+        "alergenos": [
+          "maní",
+          "gluten"
+        ],
+        "nombre": "Barra de granola",
+        "ubicaciones": {"Bodega": 6}
+      }
+    ]
+  }
+}

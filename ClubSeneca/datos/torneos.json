@@ -1,0 +1,351 @@
+{
+  "torneos": [
+    {
+      "tarifa": 60000,
+      "estado": "Finalizado",
+      "tipo": "competitivo",
+      "deporte": "tenis",
+      "posiciones": [
+        "P-2",
+        "P-3"
+      ],
+      "categoria": "",
+      "inscripciones": [
+        {
+          "fecha": "2026-12-07",
+          "tipoCupo": "preferencial",
+          "idInscripcion": "I-P-2",
+          "idParticipante": "P-2",
+          "tarifaPagada": 60000
+        },
+        {
+          "fecha": "2026-12-07",
+          "tipoCupo": "preferencial",
+          "idInscripcion": "I-P-3",
+          "idParticipante": "P-3",
+          "tarifaPagada": 60000
+        }
+      ],
+      "premios": [{
+        "posicion": 1,
+        "idTorneoOrigen": "T-1",
+        "fecha": "2026-12-07",
+        "valor": 84000,
+        "idPremio": "T-1-P1",
+        "beneficiario": "ana",
+        "clase": "PremioEfectivo"
+      }],
+      "cupos": 8,
+      "nombre": "Copa de Tenis Intermedio",
+      "partidos": [],
+      "idTorneo": "T-1",
+      "recaudo": 120000,
+      "cuposPreferenciales": 2,
+      "fecha": "2026-09-27",
+      "modalidad": "sencillos",
+      "tipoParticipante": "individual",
+      "nivel": "Intermedio",
+      "participantes": [
+        {
+          "esEmpleado": false,
+          "idParticipante": "P-2",
+          "nivel": "Intermedio",
+          "clase": "ParticipanteIndividual",
+          "username": "ana"
+        },
+        {
+          "esEmpleado": false,
+          "idParticipante": "P-3",
+          "nivel": "Intermedio",
+          "clase": "ParticipanteIndividual",
+          "username": "sofia"
+        }
+      ]
+    },
+    {
+      "tarifa": 150000,
+      "estado": "Finalizado",
+      "tipo": "competitivo",
+      "deporte": "Fútbol",
+      "posiciones": [
+        "P-5",
+        "P-6"
+      ],
+      "categoria": "Sub-17",
+      "inscripciones": [
+        {
+          "fecha": "2026-12-07",
+          "tipoCupo": "preferencial",
+          "idInscripcion": "I-P-5",
+          "idParticipante": "P-5",
+          "tarifaPagada": 150000
+        },
+        {
+          "fecha": "2026-12-07",
+          "tipoCupo": "regular",
+          "idInscripcion": "I-P-6",
+          "idParticipante": "P-6",
+          "tarifaPagada": 150000
+        }
+      ],
+      "premios": [{
+        "posicion": 1,
+        "idTorneoOrigen": "T-4",
+        "fecha": "2026-12-07",
+        "valor": 210000,
+        "idPremio": "T-4-P1",
+        "beneficiario": "Fútbol Sub-17 A",
+        "clase": "PremioEfectivo"
+      }],
+      "cupos": 4,
+      "nombre": "Interclubes de Fútbol Sub-17",
+      "partidos": [],
+      "idTorneo": "T-4",
+      "recaudo": 300000,
+      "cuposPreferenciales": 1,
+      "fecha": "2026-10-25",
+      "modalidad": "",
+      "tipoParticipante": "equipo",
+      "nivel": "",
+      "participantes": [
+        {
+          "idEquipoClub": "EQ-1",
+          "idParticipante": "P-5",
+          "integrantes": [
+            "a1",
+            "a2",
+            "a3",
+            "a4",
+            "a5",
+            "a6",
+            "a7"
+          ],
+          "clase": "EquipoTorneo"
+        },
+        {
+          "idEquipoClub": "EQ-2",
+          "idParticipante": "P-6",
+          "integrantes": [
+            "b1",
+            "b2",
+            "b3",
+            "b4",
+            "b5",
+            "b6",
+            "b7"
+          ],
+          "clase": "EquipoTorneo"
+        }
+      ]
+    },
+    {
+      "estado": "Finalizado",
+      "tipo": "recreativo",
+      "deporte": "tenis",
+      "posiciones": [
+        "P-8",
+        "P-9"
+      ],
+      "categoria": "",
+      "inscripciones": [
+        {
+          "fecha": "2026-12-07",
+          "tipoCupo": "preferencial",
+          "idInscripcion": "I-P-8",
+          "idParticipante": "P-8",
+          "tarifaPagada": 0
+        },
+        {
+          "fecha": "2026-12-07",
+          "tipoCupo": "preferencial",
+          "idInscripcion": "I-P-9",
+          "idParticipante": "P-9",
+          "tarifaPagada": 0
+        }
+      ],
+      "premios": [{
+        "posicion": 1,
+        "idTorneoOrigen": "T-7",
+        "fecha": "2026-12-07",
+        "estado": "usado",
+        "enCuenta": true,
+        "porcentaje": 20,
+        "idPremio": "T-7-B1",
+        "beneficiario": "sofia",
+        "clase": "BonoDescuento"
+      }],
+      "cupos": 8,
+      "nombre": "Tenis recreativo de noviembre",
+      "partidos": [],
+      "idTorneo": "T-7",
+      "cuposPreferenciales": 2,
+      "fecha": "2026-11-15",
+      "porcentajeBono": 20,
+      "modalidad": "sencillos",
+      "tipoParticipante": "individual",
+      "nivel": "Intermedio",
+      "participantes": [
+        {
+          "esEmpleado": false,
+          "idParticipante": "P-8",
+          "nivel": "Intermedio",
+          "clase": "ParticipanteIndividual",
+          "username": "sofia"
+        },
+        {
+          "esEmpleado": false,
+          "idParticipante": "P-9",
+          "nivel": "Intermedio",
+          "clase": "ParticipanteIndividual",
+          "username": "ana"
+        }
+      ]
+    },
+    {
+      "estado": "Finalizado",
+      "tipo": "recreativo",
+      "deporte": "Fútbol",
+      "posiciones": [
+        "P-11",
+        "P-12"
+      ],
+      "categoria": "Sub-17",
+      "inscripciones": [
+        {
+          "fecha": "2026-12-07",
+          "tipoCupo": "regular",
+          "idInscripcion": "I-P-11",
+          "idParticipante": "P-11",
+          "tarifaPagada": 0
+        },
+        {
+          "fecha": "2026-12-07",
+          "tipoCupo": "preferencial",
+          "idInscripcion": "I-P-12",
+          "idParticipante": "P-12",
+          "tarifaPagada": 0
+        }
+      ],
+      "premios": [
+        {
+          "posicion": 1,
+          "idTorneoOrigen": "T-10",
+          "fecha": "2026-12-07",
+          "estado": "usado",
+          "enCuenta": true,
+          "porcentaje": 15,
+          "idPremio": "T-10-B1",
+          "beneficiario": "b1",
+          "clase": "BonoDescuento"
+        },
+        {
+          "posicion": 1,
+          "idTorneoOrigen": "T-10",
+          "fecha": "2026-12-07",
+          "estado": "usado",
+          "enCuenta": true,
+          "porcentaje": 15,
+          "idPremio": "T-10-B2",
+          "beneficiario": "b2",
+          "clase": "BonoDescuento"
+        },
+        {
+          "posicion": 1,
+          "idTorneoOrigen": "T-10",
+          "fecha": "2026-12-07",
+          "estado": "disponible",
+          "enCuenta": true,
+          "porcentaje": 15,
+          "idPremio": "T-10-B3",
+          "beneficiario": "b3",
+          "clase": "BonoDescuento"
+        },
+        {
+          "posicion": 1,
+          "idTorneoOrigen": "T-10",
+          "fecha": "2026-12-07",
+          "estado": "disponible",
+          "enCuenta": true,
+          "porcentaje": 15,
+          "idPremio": "T-10-B4",
+          "beneficiario": "b4",
+          "clase": "BonoDescuento"
+        },
+        {
+          "posicion": 1,
+          "idTorneoOrigen": "T-10",
+          "fecha": "2026-12-07",
+          "estado": "disponible",
+          "enCuenta": true,
+          "porcentaje": 15,
+          "idPremio": "T-10-B5",
+          "beneficiario": "b5",
+          "clase": "BonoDescuento"
+        },
+        {
+          "posicion": 1,
+          "idTorneoOrigen": "T-10",
+          "fecha": "2026-12-07",
+          "estado": "disponible",
+          "enCuenta": true,
+          "porcentaje": 15,
+          "idPremio": "T-10-B6",
+          "beneficiario": "b6",
+          "clase": "BonoDescuento"
+        },
+        {
+          "posicion": 1,
+          "idTorneoOrigen": "T-10",
+          "fecha": "2026-12-07",
+          "estado": "disponible",
+          "enCuenta": true,
+          "porcentaje": 15,
+          "idPremio": "T-10-B7",
+          "beneficiario": "b7",
+          "clase": "BonoDescuento"
+        }
+      ],
+      "cupos": 4,
+      "nombre": "Fútbol recreativo Sub-17",
+      "partidos": [],
+      "idTorneo": "T-10",
+      "cuposPreferenciales": 1,
+      "fecha": "2026-11-29",
+      "porcentajeBono": 15,
+      "modalidad": "",
+      "tipoParticipante": "equipo",
+      "nivel": "",
+      "participantes": [
+        {
+          "idEquipoClub": "EQ-2",
+          "idParticipante": "P-11",
+          "integrantes": [
+            "b1",
+            "b2",
+            "b3",
+            "b4",
+            "b5",
+            "b6",
+            "b7"
+          ],
+          "clase": "EquipoTorneo"
+        },
+        {
+          "idEquipoClub": "EQ-1",
+          "idParticipante": "P-12",
+          "integrantes": [
+            "a1",
+            "a2",
+            "a3",
+            "a4",
+            "a5",
+            "a6",
+            "a7"
+          ],
+          "clase": "EquipoTorneo"
+        }
+      ]
+    }
+  ],
+  "contador": 12
+}
